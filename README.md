@@ -13,9 +13,6 @@ Como o problema envolve identificar pacientes com doença, o trabalho dá atenç
 ## Arquivos da ATV3
 
 - `atv3.ipynb` — análise, modelagem, resultados e relatório.
-- `Ativ3_Enunciado1111.pdf` — enunciado da atividade.
-- `Slides_RegressaoLogistica.pdf` — material de apoio sobre regressão logística e curva ROC.
-- `RegLogistica_Titanic_03.ipynb` — notebook de referência fornecido para calibração do limiar.
 
 ## Execução
 
